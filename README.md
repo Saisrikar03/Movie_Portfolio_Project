@@ -1,5 +1,7 @@
 🎬 MOVIE CORRELATION ANALYSIS
 
+
+
 📊 DATA ANALYST PORTFOLIO PROJECT
 
 🔹 PROJECT OVERVIEW
@@ -105,6 +107,6 @@ Perform segment analysis by genre and year
 
 👤 AUTHOR
 
-Srikar
+Srikar,
 
 Aspiring Data Analyst
