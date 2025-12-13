@@ -107,6 +107,6 @@ Perform segment analysis by genre and year
 
 👤 AUTHOR
 
-Srikar,
+Srikar
 
 Aspiring Data Analyst
