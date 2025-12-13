@@ -1,7 +1,6 @@
 🎬 MOVIE CORRELATION ANALYSIS
 
 
-
 📊 DATA ANALYST PORTFOLIO PROJECT
 
 🔹 PROJECT OVERVIEW
@@ -104,9 +103,8 @@ Add hypothesis testing
 Build regression models
 
 Perform segment analysis by genre and year
-
 👤 AUTHOR
 
-Srikar
+Sai Srikar Goranta
 
-Aspiring Data Analyst
+Aspiring Data Analyst | SQL | Data Cleaning | Analytics
