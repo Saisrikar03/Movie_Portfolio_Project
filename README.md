@@ -1,28 +1,24 @@
-🎬 Movie Correlation Analysis
+🎬 MOVIE CORRELATION ANALYSIS
+📊 DATA ANALYST PORTFOLIO PROJECT
 
-📊 Data Analyst Portfolio Project
+🔹 PROJECT OVERVIEW
 
+This project demonstrates core data analyst skills through correlation analysis on a movie dataset.
+The goal is to identify which factors most strongly influence movie revenue and popularity using data-driven techniques.
 
-👨‍💼 Project Summary
+🔹 BUSINESS & ANALYSIS OBJECTIVES
 
-This project demonstrates core data analyst skills through an in-depth correlation analysis of a movie dataset.
-The focus is on identifying key drivers of movie revenue and understanding how different variables relate to each other using data-driven methods.
+Identify key drivers of movie revenue
 
-The project follows a structured analytics workflow similar to real industry tasks.
+Measure relationships between numerical variables
 
-🎯 Business & Analysis Objectives
+Perform structured exploratory data analysis
 
-📌 Identify factors influencing movie revenue
+Present insights clearly for decision making
 
-📊 Measure strength of relationships between numerical features
+🔹 DATASET DESCRIPTION
 
-🧹 Clean and prepare raw data for analysis
-
-📈 Communicate insights through visualizations
-
-🗂️ Dataset Overview
-
-The dataset contains structured movie data including:
+The dataset includes real-world movie data such as:
 
 Budget
 
@@ -32,85 +28,81 @@ Ratings
 
 Votes
 
-Release year and other attributes
+Release year
 
-Data preprocessing included handling missing values, correcting data types, and removing inconsistencies.
+Data cleaning was performed to handle missing values, incorrect formats, and inconsistencies.
 
-🔎 Analytical Approach
+🔹 ANALYTICAL WORKFLOW
 
-📥 Data ingestion and inspection
+Data loading and inspection
 
-🧹 Data cleaning and preprocessing
+Data cleaning and preprocessing
 
-📊 Exploratory Data Analysis
+Exploratory data analysis
 
-🔗 Correlation analysis using Pearson correlation
+Correlation analysis
 
-🎨 Visualization using heatmaps and scatter plots
+Visualization and insight extraction
 
-🛠️ Tools & Skills Demonstrated
+🔹 TOOLS & SKILLS USED
 
-🐍 Python
+Python
 
-🧮 Pandas and NumPy
+Pandas and NumPy
 
-📊 Data visualization with Matplotlib and Seaborn
+Matplotlib and Seaborn
 
-🧠 Analytical thinking and insight generation
+Exploratory Data Analysis
 
-📓 Jupyter Notebook documentation
+Business insight interpretation
 
-📌 Key Insights
+🔹 KEY INSIGHTS
 
-💰 Movie budget has a strong positive correlation with gross revenue
+Budget has a strong positive correlation with gross revenue
 
-🗳️ Number of votes is more closely related to revenue than ratings
+Votes are more closely related to revenue than ratings
 
-⭐ High ratings alone do not guarantee commercial success
+High ratings alone do not guarantee financial success
 
-These insights highlight the importance of financial investment and audience reach over ratings alone.
-
-📂 Project Structure
+🔹 PROJECT STRUCTURE
 
 Movie Correlation Project.ipynb
 
 Data cleaning
 
-Exploratory analysis
+EDA
 
-Correlation matrix and visualizations
+Correlation matrix
 
-Insights and conclusions
+Visualizations and conclusions
 
-📊 Why This Project Matters for Data Analyst Roles
+🔹 VALUE FOR DATA ANALYST ROLES
 
-Shows end-to-end EDA workflow
+End-to-end EDA workflow
 
-Demonstrates business-oriented insight extraction
+Real-world messy data handling
 
-Uses real-world messy data
+Insight-focused analysis, not just coding
 
-Emphasizes interpretation, not just code
+Recruiter-friendly project structure
 
-▶️ How to Run
+🔹 HOW TO RUN
 
-📦 Clone the repository
+Clone the repository
 
-📓 Open the notebook in Jupyter Notebook or Jupyter Lab
+Open the notebook in Jupyter Notebook or Jupyter Lab
 
-▶️ Execute cells sequentially
+Run cells sequentially
 
-🚀 Future Enhancements
+🔹 FUTURE IMPROVEMENTS
 
-📐 Hypothesis testing on key variables
+Add hypothesis testing
 
-📈 Regression modeling for revenue prediction
+Build regression models
 
-🎭 Segment analysis by genre and release year
+Perform segment analysis by genre and year
 
-👤 Author
+👤 AUTHOR
 
 Srikar
 Aspiring Data Analyst
-
-⭐ If you find this project useful, consider giving it a star!
